@@ -201,3 +201,8 @@ h1 em, h2 em { color: var(--blue); font-style: normal; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
+
+/* Schlichtes Kamera-N-Markenlogo */
+.brand-symbol.logo-mark { display: inline-grid; place-items: center; width: 44px; height: 36px; background: transparent; color: var(--ink); letter-spacing: normal; }
+.brand-symbol.logo-mark svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.brand-footer .brand-symbol.logo-mark { color: #fff; }
